@@ -20,8 +20,8 @@
 - **[button-in-siyuan](https://github.com/wmy2981/button-in-siyuan)** — 在文档里插入思源原生按钮块，可绑定链接或 JavaScript 动作 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Stars](https://img.shields.io/badge/⭐-2-yellow)
 - **[opencode-go-siyuan](https://github.com/wmy2981/opencode-go-siyuan)** — 把 OpenCode Go 接成思源原生供应商，按会话传请求头并统计用量 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Stars](https://img.shields.io/badge/⭐-2-yellow)
 - **[bazaar-changelog](https://github.com/wmy2981/bazaar-changelog)** — 在思源里查看集市包的发行说明与仓库 CHANGELOG，并用它确认更新 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Stars](https://img.shields.io/badge/⭐-2-yellow)
+- **[docs-explorer-siyuan](https://github.com/wmy2981/docs-explorer-siyuan)** — 以 Windows 11 资源管理器布局管理思源笔记本与文档，支持多标签、多种视图、详情预览与快捷文件操作 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Stars](https://img.shields.io/badge/⭐-2-yellow)
 - **[s3-usage-siyuan](https://github.com/wmy2981/s3-usage-siyuan)** — 在思源里查看 S3 兼容对象存储桶的存储量、对象数、流量与请求数，支持 AWS S3、Cloudflare R2、阿里云 OSS、腾讯云 COS、华为云 OBS、火山引擎 TOS、七牛与 MinIO ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Stars](https://img.shields.io/badge/⭐-1-yellow)
-- **[docs-explorer-siyuan](https://github.com/wmy2981/docs-explorer-siyuan)** — 以 Windows 11 资源管理器布局管理思源笔记本与文档，支持多标签、多种视图、详情预览与快捷文件操作 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Stars](https://img.shields.io/badge/⭐-1-yellow)
 - **[basic-theme-siyuan](https://github.com/wmy2981/basic-theme-siyuan)** — 纯样式主题，还原思源改版前的经典浅色与深色外观 ![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white) ![Stars](https://img.shields.io/badge/⭐-0-yellow)
 
 ### 🛠️ 自托管工具

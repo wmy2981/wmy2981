@@ -1,5 +1,8 @@
 <div align="center">
 
+![Stats](https://github-readme-stats-omega-one.vercel.app/api?username=wmy2981&show_icons=true&theme=default)
+![Streak](https://streak-stats.demolab.com?user=wmy2981&theme=default)
+
 # Hi, I'm wmy2981 👋
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -11,6 +14,8 @@
 ---
 
 ### 🧩 [思源笔记](https://github.com/siyuan-note/siyuan)生态
+
+![wmy2981 的思源集市开发者主页卡片](https://siyuan-bazaar-stats-graph.sr1.cc.cd/api/developer/wmy2981?lang=auto)
 
 - **[ai-title-siyuan](https://github.com/wmy2981/ai-title-siyuan)** — 用大模型为单篇或多篇笔记生成标题，支持主流协议并复用思源已配置供应商 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Stars](https://img.shields.io/badge/⭐-4-yellow)
 - **[ref-crumbs-siyuan](https://github.com/wmy2981/ref-crumbs-siyuan)** — 在块引用搜索列表中显示每个块标题面包屑（h2-h6） ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Stars](https://img.shields.io/badge/⭐-2-yellow)
@@ -31,18 +36,10 @@
 ### 📱 客户端应用
 
 - **[sink-android](https://github.com/wmy2981/sink-android)** — Sink 短链服务的原生 Android 客户端（Kotlin + Jetpack Compose + Material Design 3） ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white) ![Stars](https://img.shields.io/badge/⭐-1-yellow)
+- **[cups-web-app](https://github.com/wmy2981/cups-web-app)** — hanxi/cups-web 的原生 Flutter 客户端（Android / Windows，支持打印排版、队列管理与远程扫描） ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white) ![Stars](https://img.shields.io/badge/⭐-1-yellow)
 
 ### 🧰 其他工具
 
 - **[skills](https://github.com/wmy2981/skills)** — 给智能体用的技能集合 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Stars](https://img.shields.io/badge/⭐-1-yellow)
 - **[deepseek-usage-cache-rate](https://github.com/wmy2981/deepseek-usage-cache-rate)** — 在 DeepSeek 用量页的 Token 柱形图悬浮窗里显示输入缓存命中率 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Stars](https://img.shields.io/badge/⭐-1-yellow)
 - **[ppm](https://github.com/wmy2981/ppm)** — Windows netsh portproxy 管理 TUI，k9s 风格终端界面管理端口转发 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![Stars](https://img.shields.io/badge/⭐-1-yellow)
-
----
-
-<div align="center">
-
-![Stats](https://github-readme-stats-omega-one.vercel.app/api?username=wmy2981&show_icons=true&theme=default)
-![Streak](https://streak-stats.demolab.com?user=wmy2981&theme=default)
-
-</div>
